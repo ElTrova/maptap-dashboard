@@ -18,6 +18,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -28,7 +30,7 @@ jobs:
           git add datos.json estado.json index.html
           git diff --cached --quiet || (git commit -m 'Actualizar resultados MapTap' && git push)
       - uses: actions/configure-pages@v5
-      - run: mkdir public && cp index.html public/
+      - run: mkdir public && cp index.html estado.json public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
