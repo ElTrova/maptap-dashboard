@@ -1,0 +1,386 @@
+{
+  "Belgium": [
+    "Bélgica",
+    "Europa"
+  ],
+  "Russia": [
+    "Rusia",
+    "Europa"
+  ],
+  "Argentina": [
+    "Argentina",
+    "América del Sur"
+  ],
+  "Germany": [
+    "Alemania",
+    "Europa"
+  ],
+  "China": [
+    "China",
+    "Asia"
+  ],
+  "India": [
+    "India",
+    "Asia"
+  ],
+  "France": [
+    "Francia",
+    "Europa"
+  ],
+  "USA": [
+    "Estados Unidos",
+    "América del Norte"
+  ],
+  "Canada": [
+    "Canadá",
+    "América del Norte"
+  ],
+  "Japan": [
+    "Japón",
+    "Asia"
+  ],
+  "Poland": [
+    "Polonia",
+    "Europa"
+  ],
+  "Bhutan": [
+    "Bután",
+    "Asia"
+  ],
+  "Australia": [
+    "Australia",
+    "Oceanía"
+  ],
+  "Belize": [
+    "Belice",
+    "América del Norte"
+  ],
+  "Sudan": [
+    "Sudán",
+    "África"
+  ],
+  "Philippines": [
+    "Filipinas",
+    "Asia"
+  ],
+  "Democratic Republic of the Congo": [
+    "República Democrática del Congo",
+    "África"
+  ],
+  "Uganda": [
+    "Uganda",
+    "África"
+  ],
+  "Colombia": [
+    "Colombia",
+    "América del Sur"
+  ],
+  "Cuba": [
+    "Cuba",
+    "América del Norte"
+  ],
+  "Ireland": [
+    "Irlanda",
+    "Europa"
+  ],
+  "Afghanistan": [
+    "Afganistán",
+    "Asia"
+  ],
+  "Peru": [
+    "Perú",
+    "América del Sur"
+  ],
+  "Bolivia": [
+    "Bolivia",
+    "América del Sur"
+  ],
+  "Guatemala": [
+    "Guatemala",
+    "América del Norte"
+  ],
+  "Italy": [
+    "Italia",
+    "Europa"
+  ],
+  "Bangladesh": [
+    "Bangladés",
+    "Asia"
+  ],
+  "Suriname": [
+    "Surinam",
+    "América del Sur"
+  ],
+  "Malawi": [
+    "Malaui",
+    "África"
+  ],
+  "Paraguay": [
+    "Paraguay",
+    "América del Sur"
+  ],
+  "France Overseas Territory": [
+    "Nueva Caledonia (Francia)",
+    "Oceanía"
+  ],
+  "Spain": [
+    "España",
+    "Europa"
+  ],
+  "Madagascar": [
+    "Madagascar",
+    "África"
+  ],
+  "Romania": [
+    "Rumania",
+    "Europa"
+  ],
+  "South Korea": [
+    "Corea del Sur",
+    "Asia"
+  ],
+  "Ethiopia": [
+    "Etiopía",
+    "África"
+  ],
+  "Czechia": [
+    "Chequia",
+    "Europa"
+  ],
+  "South Sandwich Islands": [
+    "Georgia del Sur y Sandwich del Sur",
+    "América del Sur"
+  ],
+  "New Zealand": [
+    "Nueva Zelanda",
+    "Oceanía"
+  ],
+  "Sweden": [
+    "Suecia",
+    "Europa"
+  ],
+  "Costa Rica": [
+    "Costa Rica",
+    "América del Norte"
+  ],
+  "Indonesia": [
+    "Indonesia",
+    "Asia"
+  ],
+  "Botswana": [
+    "Botsuana",
+    "África"
+  ],
+  "Sri Lanka": [
+    "Sri Lanka",
+    "Asia"
+  ],
+  "Israel": [
+    "Israel",
+    "Asia"
+  ],
+  "Mexico": [
+    "México",
+    "América del Norte"
+  ],
+  "Singapore": [
+    "Singapur",
+    "Asia"
+  ],
+  "Austria": [
+    "Austria",
+    "Europa"
+  ],
+  "Cameroon": [
+    "Camerún",
+    "África"
+  ],
+  "Panama": [
+    "Panamá",
+    "América del Norte"
+  ],
+  "Federated States of Micronesia": [
+    "Estados Federados de Micronesia",
+    "Oceanía"
+  ],
+  "England": [
+    "Inglaterra",
+    "Europa"
+  ],
+  "North Korea": [
+    "Corea del Norte",
+    "Asia"
+  ],
+  "Netherlands": [
+    "Países Bajos",
+    "Europa"
+  ],
+  "Jordan": [
+    "Jordania",
+    "Asia"
+  ],
+  "Senegal": [
+    "Senegal",
+    "África"
+  ],
+  "Egypt": [
+    "Egipto",
+    "África"
+  ],
+  "Brazil": [
+    "Brasil",
+    "América del Sur"
+  ],
+  "South Africa": [
+    "Sudáfrica",
+    "África"
+  ],
+  "Cambodia": [
+    "Camboya",
+    "Asia"
+  ],
+  "Central African Republic": [
+    "República Centroafricana",
+    "África"
+  ],
+  "Türkiye": [
+    "Turquía",
+    "Europa"
+  ],
+  "Jamaica": [
+    "Jamaica",
+    "América del Norte"
+  ],
+  "Nigeria": [
+    "Nigeria",
+    "África"
+  ],
+  "Portugal": [
+    "Portugal",
+    "Europa"
+  ],
+  "Norway": [
+    "Noruega",
+    "Europa"
+  ],
+  "Monaco": [
+    "Mónaco",
+    "Europa"
+  ],
+  "USA/Canada": [
+    "Estados Unidos / Canadá",
+    "América del Norte"
+  ],
+  "Switzerland": [
+    "Suiza",
+    "Europa"
+  ],
+  "Morocco": [
+    "Marruecos",
+    "África"
+  ],
+  "Comoros": [
+    "Comoras",
+    "África"
+  ],
+  "Ecuador": [
+    "Ecuador",
+    "América del Sur"
+  ],
+  "Sierra Leone": [
+    "Sierra Leona",
+    "África"
+  ],
+  "Myanmar": [
+    "Myanmar",
+    "Asia"
+  ],
+  "Nauru": [
+    "Nauru",
+    "Oceanía"
+  ],
+  "Albania": [
+    "Albania",
+    "Europa"
+  ],
+  "Taiwan": [
+    "Taiwán",
+    "Asia"
+  ],
+  "Iran": [
+    "Irán",
+    "Asia"
+  ],
+  "Zimbabwe": [
+    "Zimbabue",
+    "África"
+  ],
+  "Guyana": [
+    "Guyana",
+    "América del Sur"
+  ],
+  "Denmark": [
+    "Dinamarca",
+    "Europa"
+  ],
+  "Zambia": [
+    "Zambia",
+    "África"
+  ],
+  "Puerto Rico": [
+    "Puerto Rico",
+    "América del Norte"
+  ],
+  "Malaysia": [
+    "Malasia",
+    "Asia"
+  ],
+  "Vatican City": [
+    "Ciudad del Vaticano",
+    "Europa"
+  ],
+  "Ukraine": [
+    "Ucrania",
+    "Europa"
+  ],
+  "Bulgaria": [
+    "Bulgaria",
+    "Europa"
+  ],
+  "Iraq": [
+    "Irak",
+    "Asia"
+  ],
+  "Thailand": [
+    "Tailandia",
+    "Asia"
+  ],
+  "Samoa": [
+    "Samoa",
+    "Oceanía"
+  ],
+  "Pakistan": [
+    "Pakistán",
+    "Asia"
+  ],
+  "Scotland": [
+    "Reino Unido",
+    "Europa"
+  ],
+  "Gibraltar": [
+    "Gibraltar",
+    "Europa"
+  ],
+  "Estonia": [
+    "Estonia",
+    "Europa"
+  ],
+  "Kosovo": [
+    "Kosovo",
+    "Europa"
+  ],
+  "Tanzania": [
+    "Tanzania",
+    "África"
+  ]
+}
