@@ -6596,6 +6596,41 @@
       },
       {
         "dateKey": 20261206,
+        "playerKey": 2,
+        "round": 1,
+        "locationKey": 202612061,
+        "score": 86
+      },
+      {
+        "dateKey": 20261206,
+        "playerKey": 2,
+        "round": 2,
+        "locationKey": 202612062,
+        "score": 98
+      },
+      {
+        "dateKey": 20261206,
+        "playerKey": 2,
+        "round": 3,
+        "locationKey": 202612063,
+        "score": 86
+      },
+      {
+        "dateKey": 20261206,
+        "playerKey": 2,
+        "round": 4,
+        "locationKey": 202612064,
+        "score": 96
+      },
+      {
+        "dateKey": 20261206,
+        "playerKey": 2,
+        "round": 5,
+        "locationKey": 202612065,
+        "score": 75
+      },
+      {
+        "dateKey": 20261206,
         "playerKey": 3,
         "round": 1,
         "locationKey": 202612061,
@@ -7295,6 +7330,11 @@
         "dateKey": 20261206,
         "playerKey": 1,
         "score": 768
+      },
+      {
+        "dateKey": 20261206,
+        "playerKey": 2,
+        "score": 869
       },
       {
         "dateKey": 20261206,
@@ -8206,15 +8246,14 @@
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 06/12/2026 11:27 ART",
+    "stamp": "Última consulta exitosa · 06/12/2026 16:16 ART",
     "alerts": [
       "Finland: continente pendiente de clasificar",
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
-      "Manu 2026-12-06: sin registro; confirmar ausencia antes de asignar 600"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
     ],
-    "updatedAt": "2026-12-06T14:27:38.358048+00:00",
+    "updatedAt": "2026-12-06T19:16:25.153348+00:00",
     "complete": true
   },
   "guesses": {
@@ -11186,6 +11225,10 @@
       "3": [
         2.952967149863811,
         101.83727005672522
+      ],
+      "2": [
+        9.492437691751311,
+        105.54542285472584
       ]
     },
     "202612062": {
@@ -11196,6 +11239,10 @@
       "3": [
         60.68980252464504,
         22.84882039824714
+      ],
+      "2": [
+        60.92078393486164,
+        22.84710616231693
       ]
     },
     "202612063": {
@@ -11206,6 +11253,10 @@
       "3": [
         50.05818901239544,
         -72.00311311457679
+      ],
+      "2": [
+        50.727595931105526,
+        -64.45100938896378
       ]
     },
     "202612064": {
@@ -11216,6 +11267,10 @@
       "3": [
         57.11746379334659,
         35.96274417732648
+      ],
+      "2": [
+        56.57326457952862,
+        32.31680240716008
       ]
     },
     "202612065": {
@@ -11226,6 +11281,10 @@
       "3": [
         57.61186182400626,
         -151.8217091566038
+      ],
+      "2": [
+        59.770175606489325,
+        -166.39644185352356
       ]
     }
   }
