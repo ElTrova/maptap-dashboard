@@ -1,11 +1,13 @@
 {
-  "stamp": "Última consulta exitosa · 06/12/2026 16:24 ART",
+  "stamp": "Última consulta exitosa · 07/12/2026 11:44 ART",
   "alerts": [
+    "Bahrain: continente pendiente de clasificar",
     "Finland: continente pendiente de clasificar",
     "Manu 2026-10-26: no aparece en MapTap; historial conservado",
     "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-    "Manu 2026-11-16: no aparece en MapTap; historial conservado"
+    "Manu 2026-11-16: no aparece en MapTap; historial conservado",
+    "Mozambique: continente pendiente de clasificar"
   ],
-  "updatedAt": "2026-12-06T19:24:37.153002+00:00",
+  "updatedAt": "2026-12-07T14:44:59.706855+00:00",
   "complete": true
 }

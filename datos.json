@@ -239,6 +239,11 @@
         "key": 20261206,
         "date": "2026-12-06",
         "weekday": "Sunday"
+      },
+      {
+        "key": 20261207,
+        "date": "2026-12-07",
+        "weekday": "Monday"
       }
     ],
     "locations": [
@@ -2040,6 +2045,46 @@
         "round": 5,
         "city": "Kiska Island, Aleutian Islands, Alaska",
         "country": "Estados Unidos",
+        "continent": "América del Norte"
+      },
+      {
+        "key": 202612071,
+        "dateKey": 20261207,
+        "round": 1,
+        "city": "Darwin, Northern Territory",
+        "country": "Australia",
+        "continent": "Oceanía"
+      },
+      {
+        "key": 202612072,
+        "dateKey": 20261207,
+        "round": 2,
+        "city": "Manama",
+        "country": "Bahrain",
+        "continent": "Sin clasificar"
+      },
+      {
+        "key": 202612073,
+        "dateKey": 20261207,
+        "round": 3,
+        "city": "Maputo",
+        "country": "Mozambique",
+        "continent": "Sin clasificar"
+      },
+      {
+        "key": 202612074,
+        "dateKey": 20261207,
+        "round": 4,
+        "city": "Rey",
+        "country": "Irán",
+        "continent": "Asia"
+      },
+      {
+        "key": 202612075,
+        "dateKey": 20261207,
+        "round": 5,
+        "city": "Antigua Guatemala",
+        "country": "Guatemala",
         "continent": "América del Norte"
       }
     ],
@@ -6663,6 +6708,111 @@
         "round": 5,
         "locationKey": 202612065,
         "score": 64
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 1,
+        "round": 1,
+        "locationKey": 202612071,
+        "score": 100
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 1,
+        "round": 2,
+        "locationKey": 202612072,
+        "score": 42
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 1,
+        "round": 3,
+        "locationKey": 202612073,
+        "score": 78
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 1,
+        "round": 4,
+        "locationKey": 202612074,
+        "score": 93
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 1,
+        "round": 5,
+        "locationKey": 202612075,
+        "score": 86
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 2,
+        "round": 1,
+        "locationKey": 202612071,
+        "score": 82
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 2,
+        "round": 2,
+        "locationKey": 202612072,
+        "score": 83
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 2,
+        "round": 3,
+        "locationKey": 202612073,
+        "score": 9
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 2,
+        "round": 4,
+        "locationKey": 202612074,
+        "score": 90
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 2,
+        "round": 5,
+        "locationKey": 202612075,
+        "score": 93
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 3,
+        "round": 1,
+        "locationKey": 202612071,
+        "score": 89
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 3,
+        "round": 2,
+        "locationKey": 202612072,
+        "score": 80
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 3,
+        "round": 3,
+        "locationKey": 202612073,
+        "score": 66
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 3,
+        "round": 4,
+        "locationKey": 202612074,
+        "score": 80
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 3,
+        "round": 5,
+        "locationKey": 202612075,
+        "score": 96
       }
     ],
     "matches": [
@@ -7340,6 +7490,21 @@
         "dateKey": 20261206,
         "playerKey": 3,
         "score": 814
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 1,
+        "score": 835
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 2,
+        "score": 732
+      },
+      {
+        "dateKey": 20261207,
+        "playerKey": 3,
+        "score": 829
       }
     ]
   },
@@ -8243,17 +8408,39 @@
     "202612065": [
       51.98,
       177.53
+    ],
+    "202612071": [
+      -12.4634,
+      130.8456
+    ],
+    "202612072": [
+      26.2285,
+      50.5861
+    ],
+    "202612073": [
+      -25.9653,
+      32.5892
+    ],
+    "202612074": [
+      35.6069,
+      51.4378
+    ],
+    "202612075": [
+      14.5571,
+      -90.7333
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 06/12/2026 16:24 ART",
+    "stamp": "Última consulta exitosa · 07/12/2026 11:44 ART",
     "alerts": [
+      "Bahrain: continente pendiente de clasificar",
       "Finland: continente pendiente de clasificar",
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
+      "Mozambique: continente pendiente de clasificar"
     ],
-    "updatedAt": "2026-12-06T19:24:37.153002+00:00",
+    "updatedAt": "2026-12-07T14:44:59.706855+00:00",
     "complete": true
   },
   "guesses": {
@@ -11285,6 +11472,76 @@
       "2": [
         59.770175606489325,
         -166.39644185352356
+      ]
+    },
+    "202612071": {
+      "1": [
+        -12.428196826595261,
+        130.99842373810134
+      ],
+      "2": [
+        -17.223213225358077,
+        123.70846238213086
+      ],
+      "3": [
+        -14.70858643582211,
+        135.17372320962096
+      ]
+    },
+    "202612072": {
+      "1": [
+        24.567580032254323,
+        90.70897423319147
+      ],
+      "2": [
+        21.80212832608218,
+        57.352583281224064
+      ],
+      "3": [
+        18.997297863358988,
+        43.583142392138164
+      ]
+    },
+    "202612073": {
+      "1": [
+        -12.175184170610295,
+        38.68138741588593
+      ],
+      "2": [
+        7.855887812595878,
+        -65.50129983565441
+      ],
+      "3": [
+        -9.873392515221326,
+        20.590254758182073
+      ]
+    },
+    "202612074": {
+      "1": [
+        36.928549313444975,
+        48.01636473172657
+      ],
+      "2": [
+        35.859939255471545,
+        46.19343826660173
+      ],
+      "3": [
+        27.449120187828164,
+        59.87397688449805
+      ]
+    },
+    "202612075": {
+      "1": [
+        10.596956406001897,
+        -85.5476930798784
+      ],
+      "2": [
+        16.505354085838785,
+        -93.17015832465864
+      ],
+      "3": [
+        16.055948022815183,
+        -90.7123620179418
       ]
     }
   }
