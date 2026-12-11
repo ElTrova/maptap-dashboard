@@ -1,10 +1,15 @@
-import json, urllib.request, time, datetime as dt, pathlib, sys
+import json, urllib.request, time, datetime as dt, pathlib, sys, unicodedata
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parent
 PLAYERS={'Pedro':'Pepini11','Manu':'ManuPidaPida','Andru':'Andy_G_9'}
 def read(n): return json.loads((ROOT/n).read_text(encoding='utf-8'))
 def save(n,x): (ROOT/n).write_text(json.dumps(x,ensure_ascii=False,indent=2),encoding='utf-8')
 s=read('datos.json'); d=s['data']; coords=s['coords']; guesses=s.setdefault('guesses',{}); countries=read('paises.json'); alerts=[]; now=dt.datetime.now(dt.timezone.utc); today=now.date(); histories={}; failed=set()
+def country_key(value):
+ return ''.join(c for c in unicodedata.normalize('NFKD',value.casefold().strip()) if not unicodedata.combining(c))
+country_lookup={country_key(k):v for k,v in countries.items()}
+country_lookup.update({country_key(v[0]):v for v in countries.values()})
+def classify(country): return country_lookup.get(country_key(country),(country,'Sin clasificar'))
 if len(sys.argv)>1: histories=json.loads(pathlib.Path(sys.argv[1]).read_text())
 else:
  for p,n in PLAYERS.items():
@@ -27,12 +32,14 @@ for p,h in histories.items():
    alerts.append(f'{p} {day}: diferencia con historial; se conserva puntaje anterior'); continue
   dates[key]={'key':key,'date':day,'weekday':date.strftime('%A')}; matches[key,pk]={'dateKey':key,'playerKey':pk,'score':score}
   for r in rr:
-   i=r['round']; lk=key*10+i; rounds[key,pk,i]={'dateKey':key,'playerKey':pk,'round':i,'locationKey':lk,'score':r['score']}; city,_,country=r['cityName'].rpartition(','); city=city.strip() or country.strip(); country=country.strip(); label,continent=countries.get(country,(country,'Sin clasificar')); signature=(r['cityName'],r['cityLat'],r['cityLng'])
+   i=r['round']; lk=key*10+i; rounds[key,pk,i]={'dateKey':key,'playerKey':pk,'round':i,'locationKey':lk,'score':r['score']}; city,_,country=r['cityName'].rpartition(','); city=city.strip() or country.strip(); country=country.strip(); label,continent=classify(country); signature=(r['cityName'],r['cityLat'],r['cityLng'])
    if lk in observed and observed[lk]!=signature: alerts.append(f'{day} ronda {i}: ubicaciones discrepantes'); continue
    observed[lk]=signature;
    if isinstance(r.get('guessLat'),(int,float)) and isinstance(r.get('guessLng'),(int,float)) and -90<=r['guessLat']<=90 and -180<=r['guessLng']<=180: guesses.setdefault(str(lk),{})[str(pk)]=[r['guessLat'],r['guessLng']]
    locs[lk]={'key':lk,'dateKey':key,'round':i,'city':city,'country':label,'continent':continent}; coords[str(lk)]=[r['cityLat'],r['cityLng']]
-   if continent=='Sin clasificar': alerts.append(f'{country}: continente pendiente de clasificar')
+for l in locs.values():
+ l['country'],l['continent']=classify(l['country']) if country_key(l['country']) in country_lookup else (l['country'],l['continent'])
+ if l['continent']=='Sin clasificar': alerts.append(f"{l['country']}: continente pendiente de clasificar")
 for key in sorted(dates):
  for pk,p in enumerate(PLAYERS,1):
   if p in failed or (key,pk) in seen: continue

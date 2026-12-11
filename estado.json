@@ -1,17 +1,9 @@
 {
   "stamp": "Última consulta exitosa · 11/12/2026 09:12 ART",
   "alerts": [
-    "Algeria: continente pendiente de clasificar",
-    "Antarctica: continente pendiente de clasificar",
-    "Bahrain: continente pendiente de clasificar",
-    "Burkina Faso: continente pendiente de clasificar",
-    "Finland: continente pendiente de clasificar",
     "Manu 2026-10-26: no aparece en MapTap; historial conservado",
     "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-    "Manu 2026-11-16: no aparece en MapTap; historial conservado",
-    "Mozambique: continente pendiente de clasificar",
-    "Serbia: continente pendiente de clasificar",
-    "Venezuela: continente pendiente de clasificar"
+    "Manu 2026-11-16: no aparece en MapTap; historial conservado"
   ],
   "updatedAt": "2026-12-11T12:12:35.267795+00:00",
   "complete": true

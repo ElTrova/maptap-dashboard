@@ -473,7 +473,7 @@
         "round": 1,
         "city": "Istanbul",
         "country": "Turquía",
-        "continent": "Europa"
+        "continent": "Asia"
       },
       {
         "key": 202610282,
@@ -1025,7 +1025,7 @@
         "round": 5,
         "city": "Hattusa",
         "country": "Turquía",
-        "continent": "Europa"
+        "continent": "Asia"
       },
       {
         "key": 202611111,
@@ -1841,7 +1841,7 @@
         "round": 2,
         "city": "Istanbul",
         "country": "Turquía",
-        "continent": "Europa"
+        "continent": "Asia"
       },
       {
         "key": 202612013,
@@ -2040,8 +2040,8 @@
         "dateKey": 20261206,
         "round": 2,
         "city": "Tampere",
-        "country": "Finland",
-        "continent": "Sin clasificar"
+        "country": "Finlandia",
+        "continent": "Europa"
       },
       {
         "key": 202612063,
@@ -2080,8 +2080,8 @@
         "dateKey": 20261207,
         "round": 2,
         "city": "Manama",
-        "country": "Bahrain",
-        "continent": "Sin clasificar"
+        "country": "Baréin",
+        "continent": "Asia"
       },
       {
         "key": 202612073,
@@ -2089,7 +2089,7 @@
         "round": 3,
         "city": "Maputo",
         "country": "Mozambique",
-        "continent": "Sin clasificar"
+        "continent": "África"
       },
       {
         "key": 202612074,
@@ -2121,15 +2121,15 @@
         "round": 2,
         "city": "Belgrade",
         "country": "Serbia",
-        "continent": "Sin clasificar"
+        "continent": "Europa"
       },
       {
         "key": 202612083,
         "dateKey": 20261208,
         "round": 3,
         "city": "Oran",
-        "country": "Algeria",
-        "continent": "Sin clasificar"
+        "country": "Argelia",
+        "continent": "África"
       },
       {
         "key": 202612084,
@@ -2144,8 +2144,8 @@
         "dateKey": 20261208,
         "round": 5,
         "city": "Villa las Estrellas",
-        "country": "Antarctica",
-        "continent": "Sin clasificar"
+        "country": "Antártida",
+        "continent": "Antártida"
       },
       {
         "key": 202612091,
@@ -2257,7 +2257,7 @@
         "round": 4,
         "city": "Mount Roraima",
         "country": "Venezuela",
-        "continent": "Sin clasificar"
+        "continent": "América del Sur"
       },
       {
         "key": 202612115,
@@ -2265,7 +2265,7 @@
         "round": 5,
         "city": "Ouagadougou",
         "country": "Burkina Faso",
-        "continent": "Sin clasificar"
+        "continent": "África"
       }
     ],
     "rounds": [
@@ -9173,17 +9173,9 @@
   "status": {
     "stamp": "Última consulta exitosa · 11/12/2026 09:12 ART",
     "alerts": [
-      "Algeria: continente pendiente de clasificar",
-      "Antarctica: continente pendiente de clasificar",
-      "Bahrain: continente pendiente de clasificar",
-      "Burkina Faso: continente pendiente de clasificar",
-      "Finland: continente pendiente de clasificar",
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
-      "Mozambique: continente pendiente de clasificar",
-      "Serbia: continente pendiente de clasificar",
-      "Venezuela: continente pendiente de clasificar"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
     ],
     "updatedAt": "2026-12-11T12:12:35.267795+00:00",
     "complete": true
@@ -12154,13 +12146,13 @@
         3.102138794917094,
         101.61887945483342
       ],
-      "3": [
-        2.952967149863811,
-        101.83727005672522
-      ],
       "2": [
         9.492437691751311,
         105.54542285472584
+      ],
+      "3": [
+        2.952967149863811,
+        101.83727005672522
       ]
     },
     "202612062": {
@@ -12168,13 +12160,13 @@
         60.55039402961627,
         22.195065187762534
       ],
-      "3": [
-        60.68980252464504,
-        22.84882039824714
-      ],
       "2": [
         60.92078393486164,
         22.84710616231693
+      ],
+      "3": [
+        60.68980252464504,
+        22.84882039824714
       ]
     },
     "202612063": {
@@ -12182,13 +12174,13 @@
         44.02597976026202,
         -79.53354406350422
       ],
-      "3": [
-        50.05818901239544,
-        -72.00311311457679
-      ],
       "2": [
         50.727595931105526,
         -64.45100938896378
+      ],
+      "3": [
+        50.05818901239544,
+        -72.00311311457679
       ]
     },
     "202612064": {
@@ -12196,13 +12188,13 @@
         68.66428338397338,
         62.00925506259159
       ],
-      "3": [
-        57.11746379334659,
-        35.96274417732648
-      ],
       "2": [
         56.57326457952862,
         32.31680240716008
+      ],
+      "3": [
+        57.11746379334659,
+        35.96274417732648
       ]
     },
     "202612065": {
@@ -12210,13 +12202,13 @@
         56.200696406457105,
         -159.62078723228575
       ],
-      "3": [
-        57.61186182400626,
-        -151.8217091566038
-      ],
       "2": [
         59.770175606489325,
         -166.39644185352356
+      ],
+      "3": [
+        57.61186182400626,
+        -151.8217091566038
       ]
     },
     "202612071": {
