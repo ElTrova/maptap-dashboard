@@ -264,6 +264,11 @@
         "key": 20261211,
         "date": "2026-12-11",
         "weekday": "Friday"
+      },
+      {
+        "key": 20261212,
+        "date": "2026-12-12",
+        "weekday": "Saturday"
       }
     ],
     "locations": [
@@ -2266,6 +2271,46 @@
         "city": "Ouagadougou",
         "country": "Burkina Faso",
         "continent": "África"
+      },
+      {
+        "key": 202612121,
+        "dateKey": 20261212,
+        "round": 1,
+        "city": "Córdoba",
+        "country": "España",
+        "continent": "Europa"
+      },
+      {
+        "key": 202612122,
+        "dateKey": 20261212,
+        "round": 2,
+        "city": "Whanganui",
+        "country": "Nueva Zelanda",
+        "continent": "Oceanía"
+      },
+      {
+        "key": 202612123,
+        "dateKey": 20261212,
+        "round": 3,
+        "city": "Sokoto",
+        "country": "Nigeria",
+        "continent": "África"
+      },
+      {
+        "key": 202612124,
+        "dateKey": 20261212,
+        "round": 4,
+        "city": "Sanya, Hainan",
+        "country": "China",
+        "continent": "Asia"
+      },
+      {
+        "key": 202612125,
+        "dateKey": 20261212,
+        "round": 5,
+        "city": "Bethel, Alaska",
+        "country": "Estados Unidos",
+        "continent": "América del Norte"
       }
     ],
     "rounds": [
@@ -7413,6 +7458,111 @@
         "round": 5,
         "locationKey": 202612115,
         "score": 43
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 1,
+        "round": 1,
+        "locationKey": 202612121,
+        "score": 96
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 1,
+        "round": 2,
+        "locationKey": 202612122,
+        "score": 91
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 1,
+        "round": 3,
+        "locationKey": 202612123,
+        "score": 84
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 1,
+        "round": 4,
+        "locationKey": 202612124,
+        "score": 80
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 1,
+        "round": 5,
+        "locationKey": 202612125,
+        "score": 90
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 2,
+        "round": 1,
+        "locationKey": 202612121,
+        "score": 94
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 2,
+        "round": 2,
+        "locationKey": 202612122,
+        "score": 97
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 2,
+        "round": 3,
+        "locationKey": 202612123,
+        "score": 84
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 2,
+        "round": 4,
+        "locationKey": 202612124,
+        "score": 80
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 2,
+        "round": 5,
+        "locationKey": 202612125,
+        "score": 95
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 3,
+        "round": 1,
+        "locationKey": 202612121,
+        "score": 94
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 3,
+        "round": 2,
+        "locationKey": 202612122,
+        "score": 90
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 3,
+        "round": 3,
+        "locationKey": 202612123,
+        "score": 80
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 3,
+        "round": 4,
+        "locationKey": 202612124,
+        "score": 75
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 3,
+        "round": 5,
+        "locationKey": 202612125,
+        "score": 95
       }
     ],
     "matches": [
@@ -8165,6 +8315,21 @@
         "dateKey": 20261211,
         "playerKey": 3,
         "score": 726
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 1,
+        "score": 865
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 2,
+        "score": 884
+      },
+      {
+        "dateKey": 20261212,
+        "playerKey": 3,
+        "score": 854
       }
     ]
   },
@@ -9168,16 +9333,36 @@
     "202612115": [
       12.3714,
       -1.5197
+    ],
+    "202612121": [
+      37.8882,
+      -4.7794
+    ],
+    "202612122": [
+      -39.9301,
+      175.0502
+    ],
+    "202612123": [
+      13.0622,
+      5.2339
+    ],
+    "202612124": [
+      18.2533,
+      109.5036
+    ],
+    "202612125": [
+      60.7943,
+      -161.7695
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 11/12/2026 19:00 ART",
+    "stamp": "Última consulta exitosa · 12/12/2026 17:47 ART",
     "alerts": [
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
       "Manu 2026-11-16: no aparece en MapTap; historial conservado"
     ],
-    "updatedAt": "2026-12-11T22:00:31.506128+00:00",
+    "updatedAt": "2026-12-12T20:47:43.522291+00:00",
     "complete": true
   },
   "guesses": {
@@ -12559,6 +12744,76 @@
       "3": [
         -13.699947080847242,
         31.279462605477836
+      ]
+    },
+    "202612121": {
+      "1": [
+        37.70130168878803,
+        -2.3702095474884266
+      ],
+      "2": [
+        40.392406224988314,
+        -3.8558904788352666
+      ],
+      "3": [
+        40.55966520787474,
+        -5.064881442193687
+      ]
+    },
+    "202612122": {
+      "1": [
+        -43.44449114489757,
+        172.63618794386326
+      ],
+      "2": [
+        -38.811160940154394,
+        175.31815075314682
+      ],
+      "3": [
+        -43.74864219084457,
+        172.39710902304418
+      ]
+    },
+    "202612123": {
+      "1": [
+        5.916335186538841,
+        5.715800357642701
+      ],
+      "2": [
+        6.086255656832868,
+        6.533097679018405
+      ],
+      "3": [
+        5.953666358245846,
+        -0.5277582917914949
+      ]
+    },
+    "202612124": {
+      "1": [
+        28.03447506626691,
+        113.32270822092137
+      ],
+      "2": [
+        29.74902338116935,
+        114.69108434227351
+      ],
+      "3": [
+        34.17601364318415,
+        114.78272843977042
+      ]
+    },
+    "202612125": {
+      "1": [
+        63.9065395563358,
+        -154.37003017605062
+      ],
+      "2": [
+        62.02733406794391,
+        -165.320857814078
+      ],
+      "3": [
+        62.6780231265493,
+        -159.01077769286917
       ]
     }
   }
