@@ -8361,6 +8361,41 @@
       },
       {
         "dateKey": 20261218,
+        "playerKey": 1,
+        "round": 1,
+        "locationKey": 202612181,
+        "score": 89
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 1,
+        "round": 2,
+        "locationKey": 202612182,
+        "score": 92
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 1,
+        "round": 3,
+        "locationKey": 202612183,
+        "score": 97
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 1,
+        "round": 4,
+        "locationKey": 202612184,
+        "score": 98
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 1,
+        "round": 5,
+        "locationKey": 202612185,
+        "score": 90
+      },
+      {
+        "dateKey": 20261218,
         "playerKey": 2,
         "round": 1,
         "locationKey": 202612181,
@@ -9270,6 +9305,11 @@
         "dateKey": 20261217,
         "playerKey": 3,
         "score": 715
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 1,
+        "score": 939
       },
       {
         "dateKey": 20261218,
@@ -10426,14 +10466,13 @@
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 18/12/2026 08:23 ART",
+    "stamp": "Última consulta exitosa · 18/12/2026 09:02 ART",
     "alerts": [
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
-      "Pedro 2026-12-18: sin registro; confirmar ausencia antes de asignar 600"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
     ],
-    "updatedAt": "2026-12-18T11:23:34.701937+00:00",
+    "updatedAt": "2026-12-18T12:02:12.601502+00:00",
     "complete": true
   },
   "guesses": {
@@ -14245,6 +14284,10 @@
       "3": [
         45.21850913948518,
         3.8588173691631535
+      ],
+      "1": [
+        47.09014941346232,
+        1.2234890323113854
       ]
     },
     "202612182": {
@@ -14255,6 +14298,10 @@
       "3": [
         -85.77366295606012,
         81.98205844061185
+      ],
+      "1": [
+        -86.41755984315768,
+        91.73993871168933
       ]
     },
     "202612183": {
@@ -14265,6 +14312,10 @@
       "3": [
         19.56516336653301,
         42.88272501524504
+      ],
+      "1": [
+        24.141458043313076,
+        51.36480593868663
       ]
     },
     "202612184": {
@@ -14275,6 +14326,10 @@
       "3": [
         -37.45128839785801,
         142.01761728594818
+      ],
+      "1": [
+        -34.98618915974298,
+        137.47871231547762
       ]
     },
     "202612185": {
@@ -14285,6 +14340,10 @@
       "3": [
         10.730931400151839,
         2.4535136060353135
+      ],
+      "1": [
+        6.481327681350349,
+        2.1357652766177067
       ]
     }
   }
