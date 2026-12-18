@@ -294,6 +294,11 @@
         "key": 20261217,
         "date": "2026-12-17",
         "weekday": "Thursday"
+      },
+      {
+        "key": 20261218,
+        "date": "2026-12-18",
+        "weekday": "Friday"
       }
     ],
     "locations": [
@@ -2536,6 +2541,46 @@
         "city": "Banda Aceh, Sumatra",
         "country": "Indonesia",
         "continent": "Asia"
+      },
+      {
+        "key": 202612181,
+        "dateKey": 20261218,
+        "round": 1,
+        "city": "Marseille",
+        "country": "Francia",
+        "continent": "Europa"
+      },
+      {
+        "key": 202612182,
+        "dateKey": 20261218,
+        "round": 2,
+        "city": "Geographic South Pole",
+        "country": "Antártida",
+        "continent": "Antártida"
+      },
+      {
+        "key": 202612183,
+        "dateKey": 20261218,
+        "round": 3,
+        "city": "Doha",
+        "country": "Catar",
+        "continent": "Asia"
+      },
+      {
+        "key": 202612184,
+        "dateKey": 20261218,
+        "round": 4,
+        "city": "Adelaide, South Australia",
+        "country": "Australia",
+        "continent": "Oceanía"
+      },
+      {
+        "key": 202612185,
+        "dateKey": 20261218,
+        "round": 5,
+        "city": "Sekondi-Takoradi",
+        "country": "Ghana",
+        "continent": "África"
       }
     ],
     "rounds": [
@@ -8313,6 +8358,76 @@
         "round": 5,
         "locationKey": 202612175,
         "score": 32
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 2,
+        "round": 1,
+        "locationKey": 202612181,
+        "score": 97
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 2,
+        "round": 2,
+        "locationKey": 202612182,
+        "score": 91
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 2,
+        "round": 3,
+        "locationKey": 202612183,
+        "score": 99
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 2,
+        "round": 4,
+        "locationKey": 202612184,
+        "score": 87
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 2,
+        "round": 5,
+        "locationKey": 202612185,
+        "score": 84
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 3,
+        "round": 1,
+        "locationKey": 202612181,
+        "score": 95
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 3,
+        "round": 2,
+        "locationKey": 202612182,
+        "score": 90
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 3,
+        "round": 3,
+        "locationKey": 202612183,
+        "score": 80
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 3,
+        "round": 4,
+        "locationKey": 202612184,
+        "score": 91
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 3,
+        "round": 5,
+        "locationKey": 202612185,
+        "score": 84
       }
     ],
     "matches": [
@@ -9155,6 +9270,16 @@
         "dateKey": 20261217,
         "playerKey": 3,
         "score": 715
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 2,
+        "score": 899
+      },
+      {
+        "dateKey": 20261218,
+        "playerKey": 3,
+        "score": 870
       }
     ]
   },
@@ -10278,16 +10403,37 @@
     "202612175": [
       5.55,
       95.3175
+    ],
+    "202612181": [
+      43.2965,
+      5.3698
+    ],
+    "202612182": [
+      -90,
+      0
+    ],
+    "202612183": [
+      25.277,
+      51.52
+    ],
+    "202612184": [
+      -34.9285,
+      138.6008
+    ],
+    "202612185": [
+      4.9167,
+      -1.7667
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 17/12/2026 09:04 ART",
+    "stamp": "Última consulta exitosa · 18/12/2026 08:23 ART",
     "alerts": [
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
+      "Pedro 2026-12-18: sin registro; confirmar ausencia antes de asignar 600"
     ],
-    "updatedAt": "2026-12-17T12:04:10.533421+00:00",
+    "updatedAt": "2026-12-18T11:23:34.701937+00:00",
     "complete": true
   },
   "guesses": {
@@ -14089,6 +14235,56 @@
       "3": [
         -6.282828790656759,
         141.65470083706018
+      ]
+    },
+    "202612181": {
+      "2": [
+        43.39789944726766,
+        3.8720271682199114
+      ],
+      "3": [
+        45.21850913948518,
+        3.8588173691631535
+      ]
+    },
+    "202612182": {
+      "2": [
+        -85.99755373740312,
+        98.99569933668978
+      ],
+      "3": [
+        -85.77366295606012,
+        81.98205844061185
+      ]
+    },
+    "202612183": {
+      "2": [
+        25.36398584347874,
+        51.24734434262973
+      ],
+      "3": [
+        19.56516336653301,
+        42.88272501524504
+      ]
+    },
+    "202612184": {
+      "2": [
+        -37.81912426825094,
+        144.95898616984684
+      ],
+      "3": [
+        -37.45128839785801,
+        142.01761728594818
+      ]
+    },
+    "202612185": {
+      "2": [
+        7.166129844194539,
+        -8.888179604786238
+      ],
+      "3": [
+        10.730931400151839,
+        2.4535136060353135
       ]
     }
   }
