@@ -314,6 +314,11 @@
         "key": 20261221,
         "date": "2026-12-21",
         "weekday": "Monday"
+      },
+      {
+        "key": 20261222,
+        "date": "2026-12-22",
+        "weekday": "Tuesday"
       }
     ],
     "locations": [
@@ -2716,6 +2721,46 @@
         "city": "Marib",
         "country": "Yemen",
         "continent": "Asia"
+      },
+      {
+        "key": 202612221,
+        "dateKey": 20261222,
+        "round": 1,
+        "city": "Vienna",
+        "country": "Austria",
+        "continent": "Europa"
+      },
+      {
+        "key": 202612222,
+        "dateKey": 20261222,
+        "round": 2,
+        "city": "Havana",
+        "country": "Cuba",
+        "continent": "América del Norte"
+      },
+      {
+        "key": 202612223,
+        "dateKey": 20261222,
+        "round": 3,
+        "city": "Lancaster, Pennsylvania",
+        "country": "Estados Unidos",
+        "continent": "América del Norte"
+      },
+      {
+        "key": 202612224,
+        "dateKey": 20261222,
+        "round": 4,
+        "city": "Hanau",
+        "country": "Alemania",
+        "continent": "Europa"
+      },
+      {
+        "key": 202612225,
+        "dateKey": 20261222,
+        "round": 5,
+        "city": "Lomé",
+        "country": "Togo",
+        "continent": "África"
       }
     ],
     "rounds": [
@@ -8913,6 +8958,76 @@
         "round": 5,
         "locationKey": 202612215,
         "score": 90
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 1,
+        "round": 1,
+        "locationKey": 202612221,
+        "score": 93
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 1,
+        "round": 2,
+        "locationKey": 202612222,
+        "score": 100
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 1,
+        "round": 3,
+        "locationKey": 202612223,
+        "score": 99
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 1,
+        "round": 4,
+        "locationKey": 202612224,
+        "score": 95
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 1,
+        "round": 5,
+        "locationKey": 202612225,
+        "score": 96
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 3,
+        "round": 1,
+        "locationKey": 202612221,
+        "score": 98
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 3,
+        "round": 2,
+        "locationKey": 202612222,
+        "score": 100
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 3,
+        "round": 3,
+        "locationKey": 202612223,
+        "score": 95
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 3,
+        "round": 4,
+        "locationKey": 202612224,
+        "score": 99
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 3,
+        "round": 5,
+        "locationKey": 202612225,
+        "score": 80
       }
     ],
     "matches": [
@@ -9815,6 +9930,16 @@
         "dateKey": 20261221,
         "playerKey": 3,
         "score": 931
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 1,
+        "score": 964
+      },
+      {
+        "dateKey": 20261222,
+        "playerKey": 3,
+        "score": 925
       }
     ]
   },
@@ -11018,16 +11143,37 @@
     "202612215": [
       15.4625,
       45.3258
+    ],
+    "202612221": [
+      48.2082,
+      16.3738
+    ],
+    "202612222": [
+      23.1136,
+      -82.3666
+    ],
+    "202612223": [
+      40.0397,
+      -76.3044
+    ],
+    "202612224": [
+      50.1328,
+      8.9169
+    ],
+    "202612225": [
+      6.1319,
+      1.2228
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 21/12/2026 10:03 ART",
+    "stamp": "Última consulta exitosa · 22/12/2026 09:44 ART",
     "alerts": [
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
+      "Manu 2026-12-22: sin registro; confirmar ausencia antes de asignar 600"
     ],
-    "updatedAt": "2026-12-21T13:03:21.757238+00:00",
+    "updatedAt": "2026-12-22T12:44:45.150261+00:00",
     "complete": true
   },
   "guesses": {
@@ -15109,6 +15255,56 @@
       "3": [
         18.92938163821642,
         42.851400418764015
+      ]
+    },
+    "202612221": {
+      "1": [
+        48.336655322283505,
+        11.826339064068994
+      ],
+      "3": [
+        48.913176784770876,
+        16.59779984471789
+      ]
+    },
+    "202612222": {
+      "1": [
+        23.074792555800588,
+        -82.43015731557925
+      ],
+      "3": [
+        23.048276602662312,
+        -82.34409798987144
+      ]
+    },
+    "202612223": {
+      "1": [
+        40.4163106684216,
+        -75.99815384303866
+      ],
+      "3": [
+        39.76797458556415,
+        -78.88670542072043
+      ]
+    },
+    "202612224": {
+      "1": [
+        52.37563354391882,
+        9.889139786787815
+      ],
+      "3": [
+        50.156686095855655,
+        9.760667350173252
+      ]
+    },
+    "202612225": {
+      "1": [
+        7.890756940437213,
+        1.6940051525665134
+      ],
+      "3": [
+        7.64654526444835,
+        11.39721593345825
       ]
     }
   }
