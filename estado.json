@@ -1,11 +1,10 @@
 {
-  "stamp": "Última consulta exitosa · 22/12/2026 09:44 ART",
+  "stamp": "Última consulta exitosa · 23/12/2026 09:09 ART",
   "alerts": [
     "Manu 2026-10-26: no aparece en MapTap; historial conservado",
     "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-    "Manu 2026-11-16: no aparece en MapTap; historial conservado",
-    "Manu 2026-12-22: sin registro; confirmar ausencia antes de asignar 600"
+    "Manu 2026-11-16: no aparece en MapTap; historial conservado"
   ],
-  "updatedAt": "2026-12-22T12:44:45.150261+00:00",
+  "updatedAt": "2026-12-23T12:09:08.330410+00:00",
   "complete": true
 }
