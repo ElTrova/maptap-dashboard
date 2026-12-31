@@ -359,6 +359,11 @@
         "key": 20261230,
         "date": "2026-12-30",
         "weekday": "Wednesday"
+      },
+      {
+        "key": 20261231,
+        "date": "2026-12-31",
+        "weekday": "Thursday"
       }
     ],
     "locations": [
@@ -3121,6 +3126,46 @@
         "city": "Ajmer, Rajasthan",
         "country": "India",
         "continent": "Asia"
+      },
+      {
+        "key": 202612311,
+        "dateKey": 20261231,
+        "round": 1,
+        "city": "Calais",
+        "country": "Francia",
+        "continent": "Europa"
+      },
+      {
+        "key": 202612312,
+        "dateKey": 20261231,
+        "round": 2,
+        "city": "Kennedy Space Center, Florida",
+        "country": "Estados Unidos",
+        "continent": "América del Norte"
+      },
+      {
+        "key": 202612313,
+        "dateKey": 20261231,
+        "round": 3,
+        "city": "Milford Sound",
+        "country": "Nueva Zelanda",
+        "continent": "Oceanía"
+      },
+      {
+        "key": 202612314,
+        "dateKey": 20261231,
+        "round": 4,
+        "city": "Sokodé",
+        "country": "Togo",
+        "continent": "África"
+      },
+      {
+        "key": 202612315,
+        "dateKey": 20261231,
+        "round": 5,
+        "city": "Papeete, Tahiti",
+        "country": "French Polynesia",
+        "continent": "Sin clasificar"
       }
     ],
     "rounds": [
@@ -10263,6 +10308,41 @@
         "round": 5,
         "locationKey": 202612305,
         "score": 80
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 1,
+        "round": 1,
+        "locationKey": 202612311,
+        "score": 87
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 1,
+        "round": 2,
+        "locationKey": 202612312,
+        "score": 96
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 1,
+        "round": 3,
+        "locationKey": 202612313,
+        "score": 91
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 1,
+        "round": 4,
+        "locationKey": 202612314,
+        "score": 95
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 1,
+        "round": 5,
+        "locationKey": 202612315,
+        "score": 38
       }
     ],
     "matches": [
@@ -11300,6 +11380,11 @@
         "dateKey": 20261230,
         "playerKey": 3,
         "score": 882
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 1,
+        "score": 764
       }
     ]
   },
@@ -12683,16 +12768,39 @@
     "202612305": [
       26.4499,
       74.6399
+    ],
+    "202612311": [
+      50.9582,
+      1.8503
+    ],
+    "202612312": [
+      28.5729,
+      -80.649
+    ],
+    "202612313": [
+      -44.6414,
+      167.8974
+    ],
+    "202612314": [
+      8.9833,
+      1.1333
+    ],
+    "202612315": [
+      -17.5516,
+      -149.5585
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 30/12/2026 09:53 ART",
+    "stamp": "Última consulta exitosa · 31/12/2026 10:11 ART",
     "alerts": [
+      "Andru 2026-12-31: sin registro; confirmar ausencia antes de asignar 600",
+      "French Polynesia: continente pendiente de clasificar",
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
+      "Manu 2026-12-31: sin registro; confirmar ausencia antes de asignar 600"
     ],
-    "updatedAt": "2026-12-30T12:53:17.303140+00:00",
+    "updatedAt": "2026-12-31T13:11:18.963597+00:00",
     "complete": true
   },
   "guesses": {
@@ -17404,6 +17512,36 @@
       "3": [
         18.3494340097161,
         80.65370619250196
+      ]
+    },
+    "202612311": {
+      "1": [
+        45.29895674993304,
+        0.030051272934685368
+      ]
+    },
+    "202612312": {
+      "1": [
+        26.984004821502424,
+        -81.27399721654407
+      ]
+    },
+    "202612313": {
+      "1": [
+        -42.174779830329875,
+        172.39663640132295
+      ]
+    },
+    "202612314": {
+      "1": [
+        6.835346967253414,
+        0.8800082945535752
+      ]
+    },
+    "202612315": {
+      "1": [
+        -9.04840615434629,
+        160.83054193093432
       ]
     }
   }
