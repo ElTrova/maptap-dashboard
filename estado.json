@@ -1,13 +1,11 @@
 {
-  "stamp": "Última consulta exitosa · 31/12/2026 10:11 ART",
+  "stamp": "Última consulta exitosa · 31/12/2026 10:49 ART",
   "alerts": [
-    "Andru 2026-12-31: sin registro; confirmar ausencia antes de asignar 600",
     "French Polynesia: continente pendiente de clasificar",
     "Manu 2026-10-26: no aparece en MapTap; historial conservado",
     "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-    "Manu 2026-11-16: no aparece en MapTap; historial conservado",
-    "Manu 2026-12-31: sin registro; confirmar ausencia antes de asignar 600"
+    "Manu 2026-11-16: no aparece en MapTap; historial conservado"
   ],
-  "updatedAt": "2026-12-31T13:11:18.963597+00:00",
+  "updatedAt": "2026-12-31T13:49:10.915710+00:00",
   "complete": true
 }

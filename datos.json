@@ -10343,6 +10343,76 @@
         "round": 5,
         "locationKey": 202612315,
         "score": 38
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 2,
+        "round": 1,
+        "locationKey": 202612311,
+        "score": 92
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 2,
+        "round": 2,
+        "locationKey": 202612312,
+        "score": 94
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 2,
+        "round": 3,
+        "locationKey": 202612313,
+        "score": 89
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 2,
+        "round": 4,
+        "locationKey": 202612314,
+        "score": 95
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 2,
+        "round": 5,
+        "locationKey": 202612315,
+        "score": 60
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 3,
+        "round": 1,
+        "locationKey": 202612311,
+        "score": 88
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 3,
+        "round": 2,
+        "locationKey": 202612312,
+        "score": 97
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 3,
+        "round": 3,
+        "locationKey": 202612313,
+        "score": 92
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 3,
+        "round": 4,
+        "locationKey": 202612314,
+        "score": 96
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 3,
+        "round": 5,
+        "locationKey": 202612315,
+        "score": 53
       }
     ],
     "matches": [
@@ -11385,6 +11455,16 @@
         "dateKey": 20261231,
         "playerKey": 1,
         "score": 764
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 2,
+        "score": 829
+      },
+      {
+        "dateKey": 20261231,
+        "playerKey": 3,
+        "score": 816
       }
     ]
   },
@@ -12791,16 +12871,14 @@
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 31/12/2026 10:11 ART",
+    "stamp": "Última consulta exitosa · 31/12/2026 10:49 ART",
     "alerts": [
-      "Andru 2026-12-31: sin registro; confirmar ausencia antes de asignar 600",
       "French Polynesia: continente pendiente de clasificar",
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-      "Manu 2026-11-16: no aparece en MapTap; historial conservado",
-      "Manu 2026-12-31: sin registro; confirmar ausencia antes de asignar 600"
+      "Manu 2026-11-16: no aparece en MapTap; historial conservado"
     ],
-    "updatedAt": "2026-12-31T13:11:18.963597+00:00",
+    "updatedAt": "2026-12-31T13:49:10.915710+00:00",
     "complete": true
   },
   "guesses": {
@@ -17518,30 +17596,70 @@
       "1": [
         45.29895674993304,
         0.030051272934685368
+      ],
+      "2": [
+        48.02100314746801,
+        -1.2852466601745476
+      ],
+      "3": [
+        46.29292493673601,
+        5.250662077914552
       ]
     },
     "202612312": {
       "1": [
         26.984004821502424,
         -81.27399721654407
+      ],
+      "2": [
+        30.739527623936635,
+        -82.46874052156772
+      ],
+      "3": [
+        27.601583522816377,
+        -81.7137989599632
       ]
     },
     "202612313": {
       "1": [
         -42.174779830329875,
         172.39663640132295
+      ],
+      "2": [
+        -41.41414413103618,
+        172.55921948283142
+      ],
+      "3": [
+        -43.800398621127975,
+        172.32801199727632
       ]
     },
     "202612314": {
       "1": [
         6.835346967253414,
         0.8800082945535752
+      ],
+      "2": [
+        6.656785615804604,
+        0.8098007089417738
+      ],
+      "3": [
+        8.140092077812623,
+        2.4569273830587006
       ]
     },
     "202612315": {
       "1": [
         -9.04840615434629,
         160.83054193093432
+      ],
+      "2": [
+        -14.51959468354727,
+        -171.77943637973314
+      ],
+      "3": [
+        -18.114931653409553,
+        178.22399957744238
       ]
     }
   }
