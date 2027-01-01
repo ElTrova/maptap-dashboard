@@ -364,6 +364,11 @@
         "key": 20261231,
         "date": "2026-12-31",
         "weekday": "Thursday"
+      },
+      {
+        "key": 20270101,
+        "date": "2027-01-01",
+        "weekday": "Friday"
       }
     ],
     "locations": [
@@ -3166,6 +3171,46 @@
         "city": "Papeete, Tahiti",
         "country": "French Polynesia",
         "continent": "Sin clasificar"
+      },
+      {
+        "key": 202701011,
+        "dateKey": 20270101,
+        "round": 1,
+        "city": "Vancouver, British Columbia",
+        "country": "Canadá",
+        "continent": "América del Norte"
+      },
+      {
+        "key": 202701012,
+        "dateKey": 20270101,
+        "round": 2,
+        "city": "Kayseri",
+        "country": "Turquía",
+        "continent": "Asia"
+      },
+      {
+        "key": 202701013,
+        "dateKey": 20270101,
+        "round": 3,
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "continent": "Asia"
+      },
+      {
+        "key": 202701014,
+        "dateKey": 20270101,
+        "round": 4,
+        "city": "Zaragoza",
+        "country": "España",
+        "continent": "Europa"
+      },
+      {
+        "key": 202701015,
+        "dateKey": 20270101,
+        "round": 5,
+        "city": "Tsuruoka",
+        "country": "Japón",
+        "continent": "Asia"
       }
     ],
     "rounds": [
@@ -10413,6 +10458,111 @@
         "round": 5,
         "locationKey": 202612315,
         "score": 53
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 1,
+        "round": 1,
+        "locationKey": 202701011,
+        "score": 94
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 1,
+        "round": 2,
+        "locationKey": 202701012,
+        "score": 94
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 1,
+        "round": 3,
+        "locationKey": 202701013,
+        "score": 98
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 1,
+        "round": 4,
+        "locationKey": 202701014,
+        "score": 92
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 1,
+        "round": 5,
+        "locationKey": 202701015,
+        "score": 94
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 2,
+        "round": 1,
+        "locationKey": 202701011,
+        "score": 95
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 2,
+        "round": 2,
+        "locationKey": 202701012,
+        "score": 92
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 2,
+        "round": 3,
+        "locationKey": 202701013,
+        "score": 88
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 2,
+        "round": 4,
+        "locationKey": 202701014,
+        "score": 92
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 2,
+        "round": 5,
+        "locationKey": 202701015,
+        "score": 92
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 3,
+        "round": 1,
+        "locationKey": 202701011,
+        "score": 62
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 3,
+        "round": 2,
+        "locationKey": 202701012,
+        "score": 88
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 3,
+        "round": 3,
+        "locationKey": 202701013,
+        "score": 54
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 3,
+        "round": 4,
+        "locationKey": 202701014,
+        "score": 93
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 3,
+        "round": 5,
+        "locationKey": 202701015,
+        "score": 97
       }
     ],
     "matches": [
@@ -11465,6 +11615,21 @@
         "dateKey": 20261231,
         "playerKey": 3,
         "score": 816
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 1,
+        "score": 942
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 2,
+        "score": 915
+      },
+      {
+        "dateKey": 20270101,
+        "playerKey": 3,
+        "score": 828
       }
     ]
   },
@@ -12868,17 +13033,37 @@
     "202612315": [
       -17.5516,
       -149.5585
+    ],
+    "202701011": [
+      49.2827,
+      -123.1207
+    ],
+    "202701012": [
+      38.7322,
+      35.4853
+    ],
+    "202701013": [
+      16.0678,
+      108.2208
+    ],
+    "202701014": [
+      41.6488,
+      -0.8891
+    ],
+    "202701015": [
+      38.7272,
+      139.8267
     ]
   },
   "status": {
-    "stamp": "Última consulta exitosa · 01/01/2027 10:43 ART",
+    "stamp": "Última consulta exitosa · 01/01/2027 11:49 ART",
     "alerts": [
       "French Polynesia: continente pendiente de clasificar",
       "Manu 2026-10-26: no aparece en MapTap; historial conservado",
       "Manu 2026-11-09: no aparece en MapTap; historial conservado",
       "Manu 2026-11-16: no aparece en MapTap; historial conservado"
     ],
-    "updatedAt": "2027-01-01T13:43:03.504375+00:00",
+    "updatedAt": "2027-01-01T14:49:12.982084+00:00",
     "complete": true
   },
   "guesses": {
@@ -17660,6 +17845,76 @@
       "3": [
         -18.114931653409553,
         178.22399957744238
+      ]
+    },
+    "202701011": {
+      "1": [
+        50.629692459780046,
+        -119.62425306142306
+      ],
+      "2": [
+        47.23136051008396,
+        -122.33565706281347
+      ],
+      "3": [
+        53.31290115361884,
+        -75.65158693666626
+      ]
+    },
+    "202701012": {
+      "1": [
+        37.762127420374,
+        32.317806333291074
+      ],
+      "2": [
+        40.11335765222743,
+        31.424530384774215
+      ],
+      "3": [
+        37.82957754294295,
+        28.775633111928954
+      ]
+    },
+    "202701013": {
+      "1": [
+        16.645288245892264,
+        107.3222549745085
+      ],
+      "2": [
+        10.677373901159095,
+        107.26166511789496
+      ],
+      "3": [
+        44.56041974292259,
+        119.90618555942173
+      ]
+    },
+    "202701014": {
+      "1": [
+        38.448061778938715,
+        -3.13476522228289
+      ],
+      "2": [
+        39.52689765307347,
+        -4.343197939897135
+      ],
+      "3": [
+        40.98768433651955,
+        -4.7747481125908715
+      ]
+    },
+    "202701015": {
+      "1": [
+        36.89018248579343,
+        137.94898562488797
+      ],
+      "2": [
+        36.16715023730969,
+        137.26038060522907
+      ],
+      "3": [
+        37.71683516716823,
+        140.25699571398718
       ]
     }
   }
