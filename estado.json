@@ -1,11 +1,14 @@
 {
-  "stamp": "Última consulta exitosa · 01/01/2027 11:49 ART",
+  "stamp": "Última consulta exitosa · 02/01/2027 09:18 ART",
   "alerts": [
+    "Andru 2027-01-02: sin registro; confirmar ausencia antes de asignar 600",
+    "Bermuda: continente pendiente de clasificar",
     "French Polynesia: continente pendiente de clasificar",
     "Manu 2026-10-26: no aparece en MapTap; historial conservado",
     "Manu 2026-11-09: no aparece en MapTap; historial conservado",
-    "Manu 2026-11-16: no aparece en MapTap; historial conservado"
+    "Manu 2026-11-16: no aparece en MapTap; historial conservado",
+    "Manu 2027-01-02: sin registro; confirmar ausencia antes de asignar 600"
   ],
-  "updatedAt": "2027-01-01T14:49:12.982084+00:00",
+  "updatedAt": "2027-01-02T12:18:31.303279+00:00",
   "complete": true
 }
